@@ -47,9 +47,9 @@ c)	Special Character Validation:
  
 d)	Uppercase or Lowercase Validation: 
   
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/p4.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/p4.jpg)
 Q2) Middle word, longest word and reverse of the sentence screen shot:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/q2.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/q2.jpg)
 
 
   
@@ -66,7 +66,7 @@ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%
 Q3) Finding triplets in a list with sum equals 0:
 
 
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/q3.jpg
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/q3.jpg)
 
 
 
@@ -84,7 +84,7 @@ Q4) Finding common and uncommon students between two lists:
   
 
 
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/q4.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/q4.jpg)
 
 
 
@@ -95,12 +95,12 @@ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%
 Explanation of the implementation including code snippet 
 Q1) Password validation:
 a)	User input:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c1.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c1.jpg)
  
 The program starts by asking user to input a password. After that it stores the password into a “password” variable and stores the length of the password in a “lencheck” variable. Then the validation flags (checklen, checknumeric, checkspecial, check_upper_lower, Done) are declared and set to false so that while loops can be run on the condition that these flags are not true. A list named ‘a’ stores the special character that will be validated against user input later in the program. Also, a variable called specialcharacter_count is declared and set to 0. This variable is used later in program for special character validation.  The first while loop executes, when it sees the Flag “Done” = False. This loop contains 4 nested loops to validate 4 requirements for the password.  
 
 b)	Length Validation:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c2.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c2.jpg)
  
 In this nested while loop there are two if statements. The first if statement checks if the length of the password is less than 6 and gives an error to the user and ask user to re-enter password between length of 6 and 16. The second if statement check if the length of the password is greater than 16 and gives an error to the user and ask user to re-enter password between length of 6  and 16. Once these checks are validated, the program goes into else statemen where the “checklen” Flag is switched to True and the nested loop is terminated.
 
@@ -109,12 +109,12 @@ In this nested while loop there are two if statements. The first if statement ch
 
 
 c)	Number Validation:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c3.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c3.jpg)
  
 In this nested while loop there are two if statements. The first if statement checks if the password entered by the user contains all the alphabets if so then it gives an error to the user and ask user to re-enter password that contains at least 1 number. The second if statement checks if the password entered by the user contains all the numbers if so then it gives an error to the user and ask user to re-enter password that contains at least 1 alphabet. Once these checks are validated, the program goes into else statemen where the “checknumeric” Flag is switched to True and the nested loop is terminated.
 
 d)	Special Character Validation:
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c4.jpg
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c4.jpg)
 
 In this nested while loop there is a nested for loop. With in the for loop, programs count the number of special characters that are from list “a” and are present in the password. This count is stored into “specialcharacter_count” variable. At the end of the for loop there is an if statement that checks the count of special character in the password. If this count is 0 then the program gives an error to the user and ask user to re-enter password that contains at least 1special character from list “a”. Once this check is validated, the program goes into else statemen where the “checkspecial” Flag is switched to True and the nested loop is terminated.
 
@@ -128,23 +128,23 @@ In this nested while loop there is a nested for loop. With in the for loop, prog
 
 
 e)	Upper-case and lower-case validation:
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c5.jpg
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c5.jpg)
 
 In this nested while loop there are two if statements. The first if statement checks if the password entered by the user contains all the lower-case letters if so then it gives an error to the user and ask user to re-enter password that contains at least 1 upper-case letter. The second if statement checks if the password entered by the user contains all the upper-case letter if so then it gives an error to the user and ask user to re-enter password that contains at least 1 lower-case letter. Once these checks are validated, the program goes into else statemen where the “check_upper_lower” Flag is switched to True and the nested loop is terminated.
 
 f)	The final conformation:
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c6.jpg
+![]( https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/c6.jpg)
 
 In this part, once all the validations are met, a conformation message is presented to the user. The “Done” Flag is switched to True and the very first while loop as well as program is terminated.
 
 Q2) Finding the middle and longest word and reverse word order of the sentence:
  
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/d2.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/d2.jpg)
 
 The program starts by asking the user to enter a sentence and stores the input in a variable called “sentence”. Then this string is break up into words by using .split function and stored into “my_sentence” variable. After that an empty list is declared with the name “word_count”. This list will be used later by the program to store words along with their respective length. Another empty list with the name “longest_word” is created that will be use later by the program to store the tuple that contains the longest word along with its respective length. A variable “a” is declared to store the length of my_sentence. A variable “b” is declared to find the middle index of the string. The if statement checks if the length of sentence is even, if so it will print the middle two words. The else statement checks if the length of the sentence is odd, if so it will print the middle word. The for loop appends the word_count list with words and their respective length. After this .sort function is used to sort this list so that longest word goes to the last of the list. Longest_word list is set to the last tuple in word_count and the longest word is printed. Finally, the reverse of the words in sentence is found by using. join[::-1] function and is printed. 
 
 Q3) Finding triplets in the list that sums to 0:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/d3.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/d3.jpg)
  
 In this question a simple technique of 3 for loops is used to find the triplets in the list with sum equals to zero. The first for loop runs from first index to the 3rd last index in the list, the second for loop runs from 2nd index in the list to second last index in the list, the last from loop runs from 3rd index in the list to last index in the list, these three loops adds all the possible combinations of the triplets in the list and finds the ones whose sum is equal to zero. Once such triplets are found they are printed on the screen. All this logic is stored into a function called “sum_triplets”. This function takes two input a list and its length. The length of the list is used to set the upper limit on the for loops. 
 
@@ -159,7 +159,7 @@ In this question a simple technique of 3 for loops is used to find the triplets 
 
 
 Q4) Finding the common and uncommon students in two classes:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/d4.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/d4.jpg)
 
  
              In this program two list, Python, and Web Application, stores the name of the students who are taking these courses. pl stores the length of python list, and wl stores the length of web application list. Common_students is the list that will contain the students that are common in both classes. Not_common is the list that will contain students that are not common in both classes. For loop is used to find the common students in both classes and once such student is found common_student is appended with the student name. once all the common students are found and stored into a common_student list, this list is compared with name of students in python and web application to find students that are in those courses but not in common list. Once such students are found not_common list is appended with their name. At the end the results are printed. 
