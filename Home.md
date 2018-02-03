@@ -36,14 +36,14 @@ Input/output (screenshots):
 Q1) Password validation:
 a)	Length Validation:
 
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/p1.jpg
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/p1.jpg)
 
 b)	Number Validation: 
 
  
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/p2.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/p2.jpg)
 c)	Special Character Validation:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/p3.jpg
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%201%20lab%201/lab%201%20images/p3.jpg)
  
 d)	Uppercase or Lowercase Validation: 
   
