@@ -36,7 +36,7 @@ Input/output (screenshots):
 Q1) Books in a Dictionary:
 a)	Code:
 
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im1.JPG
+![] (https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im1.JPG)
 
 b)	Results: 
 https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%202.JPG
