@@ -36,10 +36,10 @@ Input/output (screenshots):
 Q1) Books in a Dictionary:
 a)	Code:
 
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im1.JPG
 
 b)	Results: 
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%202.JPG
  
 
 
@@ -48,8 +48,10 @@ Q2) Contact list/ Edit Functionalities:
 
 a)	Code: 
 
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%203.JPG
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%204.JPG
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%205.JPG
 
- 
 
  
  
@@ -57,14 +59,15 @@ a)	Code:
 
 Results: 
 a)	Display contacts by name: 
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%206.JPG
   
 b)	Display contacts by number: 
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%207.JPG
 c)	Edit by name: 
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%208.JPG
 d)	Exit:
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%209.JPG
 
 
 
@@ -76,29 +79,30 @@ d)	Exit:
 Q3) Airline Management system:
 Code:
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2011.JPG
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2012.JPG
  
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2013.JPG
 Results:
 a)	Passenger booking a flight:
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2014.JPG
 b)	A visitor visiting the airline site:
 
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2015.JPG
 
 c)	An Employee:
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2016.JPG
 
 
 Q4) Generating a random vector of size 15(range 0 to 20) and finding the most frequent integer in it:
 
 Code:
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2017.JPG
 
 Results:
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2018.JPG
 Explanation of the implementation including code snippet 
 Q1) :Books in a Dictionary: 
 The program starts by creating an empty dictionary named “book”. After that it stores some books and their prices in key, value pair fashion with in that dictionary. Then, it represents the list of books along with their respective prices to the users and ask them to insert a starting and ending price range for which, they intend to buy the books and stores these values in the variable “a” and “b” respectively. Then it creates a variable “c” that adds 1 to the value of variable b, so that to include the upper limit provided by the user with in the range function. Finally, the program uses the for loop and in function of python to print the list of the books that are within the range of the user. If, it doesn’t find any such list the program will display an error message and will terminate. 
