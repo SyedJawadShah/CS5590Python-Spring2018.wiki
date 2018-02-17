@@ -48,9 +48,9 @@ Q2) Contact list/ Edit Functionalities:
 
 a)	Code: 
 
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%203.JPG
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%204.JPG
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%205.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%203.JPG)
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%204.JPG)
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%205.JPG)
 
 
  
@@ -59,15 +59,15 @@ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20A
 
 Results: 
 a)	Display contacts by name: 
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%206.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%206.JPG)
   
 b)	Display contacts by number: 
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%207.JPG
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%207.JPG)
 c)	Edit by name: 
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%208.JPG
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%208.JPG)
 d)	Exit:
  
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%209.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%209.JPG)
 
 
 
@@ -79,38 +79,38 @@ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20A
 Q3) Airline Management system:
 Code:
  
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2011.JPG
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2012.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2011.JPG)
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2012.JPG)
  
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2013.JPG
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2013.JPG)
 Results:
 a)	Passenger booking a flight:
  
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2014.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2014.JPG)
 b)	A visitor visiting the airline site:
 
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2015.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2015.JPG)
 
 c)	An Employee:
  
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2016.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2016.JPG)
 
 
 Q4) Generating a random vector of size 15(range 0 to 20) and finding the most frequent integer in it:
 
 Code:
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2017.JPG
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2017.JPG)
 
 Results:
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2018.JPG
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2018.JPG)
 Explanation of the implementation including code snippet 
 Q1) :Books in a Dictionary: 
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im1.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im1.JPG)
 The program starts by creating an empty dictionary named “book”. After that it stores some books and their prices in key, value pair fashion with in that dictionary. Then, it represents the list of books along with their respective prices to the users and ask them to insert a starting and ending price range for which, they intend to buy the books and stores these values in the variable “a” and “b” respectively. Then it creates a variable “c” that adds 1 to the value of variable b, so that to include the upper limit provided by the user with in the range function. Finally, the program uses the for loop and in function of python to print the list of the books that are within the range of the user. If, it doesn’t find any such list the program will display an error message and will terminate. 
 
 Q2) Contact list/ Edit Functionalities:
 a)	Start, display contact by name/ by number functionality:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2019.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2019.JPG)
  
 
 
@@ -134,8 +134,8 @@ The program starts by creating a list of dictionaries that stores contact’s na
 
 
 b)	Edit mode / exiting the program: 
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2020.JPG
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2021.JPG
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2020.JPG)
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2021.JPG)
  
 If the users press e the system enters an edit mode and displays the names of the contacts that can be edited and ask the user to provide the name of the contact that he/she intends to edit. Once the user provides the name of the contact the code displays that user information to the user and asks from the user what needs to be edited, name, number, or email. If user presses 1, the system asks for new name, if user enters 2 the program asks for the new number and if user enters 3 the code asks for the new email. Once the edited information is provided the system displays the edited contact list to the user. If/else statements are using to make this logic and it is applied to all the four contacts in the list. 
 If the user wants to exit the system, he/she can simply press the x in the menu option and the code will break and system will terminate. 
@@ -143,7 +143,7 @@ If the user wants to exit the system, he/she can simply press the x in the menu 
 Q3) Airline Management system: 
 Creation of 6 classes and their relation: 
 
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2022.JPG
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2022.JPG)
 
  
 
@@ -178,7 +178,7 @@ A super class Booking_details. This class has multiple inheritance and has Passe
 
 
 User interface: 
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2023.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im%2023.JPG)
  
 
 
@@ -193,7 +193,7 @@ In the user interface the code as from user weather he is a passenger or employe
 
 
 Q4) Generating a random vector of size 15(range 0 to 20) and finding the most frequent integer in it:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im24.JPG
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Lab%202%20Assignemnt%202/Documentation/images/im24.JPG)
  
              In this program NumPy functionality is imported and a random vector of integers of size 15(range 0 to 20) is generated and stored in a variable called ‘a’. Then the program print this vector to the user. After that using bincount functionality of NumPy, the code counts the frequency of each integer within the vector and store these values in a variable called common. Lastly the code uses argmax functionality of NumPy and finds the integer that has the highest frequency and stores into a variable called ‘result’, which is printed at the end.
 
