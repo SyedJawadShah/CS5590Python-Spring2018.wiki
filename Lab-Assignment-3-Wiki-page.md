@@ -36,10 +36,10 @@ Input/output (screenshots):
 Q1) Linear Discriminant Analysis:
 a)	Code:
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p1.JPG
 
 b)	Results: 
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p2.JPG
  
 
 
@@ -50,45 +50,50 @@ a)	Code:
 
  
 
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p3.JPG
 
 
 
 
 Results: 
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p4.JPG
 
 
 Q3) Natural language processing:
 Code:
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p5.JPG
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p6.JPG
  
 
 Results:
 a)	Applying lemmatization on the words:
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p7.JPG
 
  
 
 b)	Applying the bigram on the text:
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p8.JPG
 
 c)	Calculate the word frequency (bi-gram frequency) of the words (bi-grams):
 
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p9.JPG
 
  
 
 
 d)	Choose top five bi-grams that has been repeated most:
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p10.JPG
  
 e)	Find all the sentences with those most repeated bi-grams, extract those sentences and concatenate:
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p11.JPG
 
  
 
 Explanation of the implementation including code snippet 
 Q1) : Linear Discriminant Analysis:
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p1.JPG
  
 The program starts by importing all the libraries necessary that are required, for plotting, for loading data, and for implementing Linear Discriminant Analyses. Iris data is used, which contains 4 attributes of the flowers, sepal length, sepal width, petal length and petal width. The goal of the program is to apply Linear Discriminant Analyses to this data and classify the flowers into three categories, setosa, versicolor, and verginicia. The color used for plotting are blue, green and purple. At the end the program classifies the data into either of the 3 flowers. Since there were three classes in the response, LDA was a better choice for model.
 Explanations about the difference of logistic regression and Linear Discriminant Analysis:
@@ -98,18 +103,17 @@ Explanations about the difference of logistic regression and Linear Discriminant
 Q2) SVM model:
 a)	Dataset selection, loading, splitting the data to 20% testing data, 80% training data:
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p12.JPG
 
 The program starts by importing all the libraries for datasets, SVM model and splitting the data into training data and test data. The data set used is from datasets library, related to the breast cancer patients. The data is split into training data (80%) and test data (20%). 
 
 b)	SVC with Linear kernel:
  
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p13.JPG
 The variable model_linear implements a SVC model with linear kernel. After that this model is applied to the data and the model score and accuracy is obtained by .score and .accuracy_score functions of python svc. 
 
 c)	SVC with Rbf kernel:
- 
-
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p141.JPG
 The variable model_rbf implements a SVC model with Rbf kernel. After that this model is applied to the data and the model score and accuracy is obtained by .score and .accuracy_score functions of python svc. 
       Accuracy report of linear kernel and Rbf kernel:
 The accuracy of linear kernel is 92% and score of 0.96.
@@ -125,18 +129,18 @@ Q3) Natural Language processing:
 a)	Using Lemmatization, apply lemmatization on the words
  
 
-
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p14.JPG
  
 
 The program starts by importing all the libraries needed for natural language processing. First, it reads a input file “Q3inputfile”. Then it tokenizes the sentences with in that text file. After that the word in the text files are tokenized so that it can be used for lemmatization. For loops are used for word tokenization and lemmatization. At the end of this section of the code the lemmatization is printed as a output. 
 
 b)	Applying the bigram on the text, calculating their frequency, choosing top 5 bigrams:
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p15.JPG
 
 So, in this part the ngram feature of python is used to create the bigrams. The bigrams frequency was then counted using nltk.FreqDist functionality of the python. After that a for loop was used to store the bi-grams along with their frequencies in a list called bigram_freq and the list was printed. After that most_common() function of the python was used to extract the 5 most common bigrams from bigram_freq and stored it in bigram_5common list. This list was also printed. 
  
 C)  Finding all the sentences with those most repeated bi-grams, extracting those sentences and concatenating:
- 
+ https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/Assignment%203%20lab%203/Documentation/images/p16.JPG
 Once the 5 most common bigrams were found along with their respective frequencies, the text from those bigrams was extracted and stored in a list called bigram_text and the list was printed. The text was compared with all the lines in the input file and the sentences that contained those bigrams were concatenated in a list called concatenate_list. A for loop in range 5 was used because there were only 5 bigrams that we need to find the in the sentences. At the end of the program the list that contains all the sentences that has the 5 most common bigrams, concatenate_list, was printed. 
 
 
