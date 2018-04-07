@@ -23,6 +23,10 @@ Class ID: 46
 
  
 Author: Syed Jawad Hussain Shah 
+Code Screen Shots:
+
+Output Screen Shots:
+
 Introduction: 
                        Logistic regression is a statistical model that classifies the data into two categories or classes. This model can be applied to different data sets where a linear boundary can be obtained between data values such that data points belongs to only one side of the boundary. TensorFlow is open source library that uses data flow graphs to compute numerical problems. Within TensorFlow, TensorBoard is a composition of web applications used to analyzed and inspect tensor graphs and run.
 Objective: 
