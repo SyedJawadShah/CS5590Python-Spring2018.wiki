@@ -31,22 +31,27 @@ Approaches/Methods:
                The approach used in this program is to implement Convolutional neural network (CNN) model on the data for text classification purposes.  The data used is taken from Consumer Financial Protection Bureau(CFPB)database. This database contains complaints from consumer on financial issues. The model was initially trained and then predictions were made on the basis of training and weight was set accordingly to improve the model accuracy. 
 
 Workflow: 
-1)	Libraries were imported
+1)	Libraries were imported:
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/01.JPG)
  
 2)	CNN model was defined:
  
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/02.JPG)
  
 
 3)	Parameters were defined for the model
-
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/03.JPG)
+ 
  
 
 4)	Model accuracy was calculated:
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/04.JPG)
  
 5)	 The model score, and loss was calculated:
  
 
-	
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/05.JPG)
+ 	
 
 
 
@@ -55,6 +60,7 @@ Datasets:
 The data used is taken from Consumer Financial Protection Bureau(CFPB)database. This database contains complaints from consumer on financial issues. The Data contains 9 classes and therefore meet the requirement of minimum 5 classes set for this assignment. 
 Parameters:
 The parameters used are as following:
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/03.JPG)
  
 
 
@@ -65,6 +71,9 @@ Conclusion:
                     The model average accuracy was 93.93 % which shows that this approach is quite reliable and can be used to classify more of the similar data. However, when the number of turns (epochs) was put less than 10 to change the hyperparameters, the accuracy fell to below than 90 %, which means that model performs better with more repetitions. The graphs of the model can be seen on TensorBoard. The screenshots of TensorBoard Graph is pasted along with results below:
 
 
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/06.JPG)
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/07.JPG)
+ 
  
  
 
