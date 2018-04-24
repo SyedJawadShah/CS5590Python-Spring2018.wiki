@@ -75,8 +75,7 @@ Conclusion:
 
 
  ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/06.JPG)
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/737e7c55b8c2a39dee3cc2be9a3ad364dc418aba/DLAssignment2/Documentation/images/07.jpg
- 
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/737e7c55b8c2a39dee3cc2be9a3ad364dc418aba/DLAssignment2/Documentation/images/07.jpg  )
  
  
 
