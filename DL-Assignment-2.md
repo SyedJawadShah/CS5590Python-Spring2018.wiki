@@ -40,11 +40,13 @@ Workflow:
  
 
 3)	Parameters were defined for the model
+
 ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/03.JPG)
  
  
 
 4)	Model accuracy was calculated:
+
  ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/04.JPG)
  
 5)	 The model score, and loss was calculated:
@@ -60,7 +62,8 @@ Datasets:
 The data used is taken from Consumer Financial Protection Bureau(CFPB)database. This database contains complaints from consumer on financial issues. The Data contains 9 classes and therefore meet the requirement of minimum 5 classes set for this assignment. 
 Parameters:
 The parameters used are as following:
- ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/03.JPG)
+ 
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/03.JPG)
  
 
 
@@ -72,7 +75,7 @@ Conclusion:
 
 
  ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/06.JPG)
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DLAssignment2/Documentation/images/07.JPG)
+https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/737e7c55b8c2a39dee3cc2be9a3ad364dc418aba/DLAssignment2/Documentation/images/07.jpg
  
  
  
