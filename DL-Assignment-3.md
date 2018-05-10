@@ -38,11 +38,12 @@ CNN:
 
 LSTM:
 
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_libimport.JPG) 
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_libimport.JPG) 
 
 RNN:
  
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_libimport.JPG) 
+
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_libimport.JPG) 
 
 2)	Then, three models were defined:
 
@@ -58,10 +59,11 @@ CNN:
 
 LSTM:
  
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_model1.JPG) 
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_model2.JPG)
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_model1.JPG) 
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_model2.JPG)
 
 RNN:
+
 ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_model1.JPG)
 ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_model2.JPG)
  
@@ -74,7 +76,8 @@ RNN:
 
 
 CNN:
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_Parameter.JPG)
+
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_Parameter.JPG)
  
 
 
@@ -83,21 +86,25 @@ CNN:
 
 
 LSTM:
+ 
 ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_Parameter.JPG)
  
 RNN:
- https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_Parameter.JPG
+ 
+ ![]( https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_Parameter.JPG)
 
 
 
 4)	In the last stages, model accuracy was calculated for Three models:
 
 CNN:
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_accuracy.JPG)
+
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_accuracy.JPG)
  
 
 
 LSTM:
+
  ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_accuracy1.JPG)
 
 
@@ -108,6 +115,7 @@ LSTM:
 
 
 RNN:
+ 
 ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_Accuracy.JPG)
  
  
