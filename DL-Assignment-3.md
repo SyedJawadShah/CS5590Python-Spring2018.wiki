@@ -41,12 +41,15 @@ LSTM:
 ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_libimport.JPG) 
 
 RNN:
+ 
 ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_libimport.JPG) 
 
 2)	Then, three models were defined:
 
 CNN:
-https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_codemain.JPG
+
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_codemain.JPG)
+![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_echo.JPG)
  
  
  
