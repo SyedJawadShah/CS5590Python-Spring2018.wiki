@@ -141,6 +141,8 @@ RNN:
 
 Datasets: 
 The data used is taken from C.Calheiros, S.Moro, P.Rita (ISCTE-IUL), https://archive.ics.uci.edu/ml/datasets/Eco-hotel. This dataset contained text reviews of the Areias do Seixo Eco-Resort, Portugal. The dataset contained 401 reviews that were collected between January and August of 2015. The reviews contained both positive and negative reviews for this hotel. This data was stored in the “Echo_hotel” text file and this same file was used as a data source for all the three models. The models were implemented to separate positive reviews from negative and count the number of each. 
+
+
 Parameters:
 The parameters used for three models are as follow:
 CNN:
