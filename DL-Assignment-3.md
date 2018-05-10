@@ -122,13 +122,16 @@ RNN:
 5)	Finally, score, and loss was calculated for 3 models:
 
 CNN:
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_loss.JPG)
+
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_loss.JPG)
  
 LSTM:
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_loss.JPG)
+
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_loss.JPG)
  
 RNN:
- ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_Loss.JPG)
+
+  ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_Loss.JPG)
 
 	
 
@@ -142,18 +145,19 @@ Parameters:
 The parameters used for three models are as follow:
 CNN:
  
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_Parameter.JPG)
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_Parameter.JPG)
 
 
 
 RNN:
  
 
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_Parameter.JPG)
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/RNN_Parameter.JPG)
 
 
 LSTM:
- ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_Parameter.JPG)
+
+  ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/LSTM_Parameter.JPG)
 
 
 
@@ -167,7 +171,8 @@ Conclusion:
 
 Output and TensorBoard Screenshots for 3 models:
 CNN:
-![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_OUTPUT.JPG) 
+
+ ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_OUTPUT.JPG) 
 ![](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%203/Documentation/Image/CNN_Tensor.jpg)
 
  
