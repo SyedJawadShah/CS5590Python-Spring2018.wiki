@@ -21,5 +21,6 @@ MountainCar:
 
 
 Analysis and Conclusion: 
-               The scores of the Cartpole were positive values and for MountainCar were negative values. This observation is evident in the images provided above. Further, it was also noticed that Cartpole was an unstable cart which often goes off the picture. The similar observation were made for MountainCar.  From these observations, it can be concluded that without DQN these games were not stable and with DQN the games were stable and there was less chance of Failing. Thus, DQN is better option because it reinforces learning of the model.
+              
+        The scores of the Cartpole were positive values and for MountainCar were negative values. This observation is evident in the images provided above. Further, it was also noticed that Cartpole was an unstable cart which often goes off the picture. The similar observation were made for MountainCar.  From these observations, it can be concluded that without DQN these games were not stable and with DQN the games were stable and there was less chance of Failing. Thus, DQN is better option because it reinforces learning of the model.
 
