@@ -20,7 +20,7 @@ DL- ASSIGNMENT-1
 By: Syed Jawad Hussain Shah
 Student ID: 16117985
 Class ID: 46
-![picture 1](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%201/Documentation/Image/14.JPG)
+
  
 Author: Syed Jawad Hussain Shah 
 Code Screen Shots Urls:
