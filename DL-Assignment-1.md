@@ -1,6 +1,6 @@
 CS5590/490-Python/Deep Learning
 
-
+![picture 1](https://github.com/SyedJawadShah/CS5590Python-Spring2018/blob/master/DL-Assignment%201/Documentation/Image/15.JPG)
 
 
 DL- ASSIGNMENT-1
